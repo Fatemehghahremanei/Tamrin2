@@ -1,1 +1,13 @@
 /* You can add global styles to this file, and also import other style files */
+@font-face {
+    font-family: Persian;
+    src: url('/font/persian.woff2');
+}
+body{
+    margin: 0;
+    background-image: linear-gradient(100deg, #ff9a9dd3 0%, #fad0c4c8 99%, #fad0c4dd 100%);
+
+}
+*{
+    font-family: Persian;
+}
