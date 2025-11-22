@@ -1,0 +1,31 @@
+.banner{
+    background-color: rgb(255, 125, 190);
+    color: #000;
+    font-weight: bold;
+    font-size: 2em;
+    text-align: center;
+    text-shadow: 2px 2px 4px black;
+    padding: 1.5em;  
+}
+.menu{
+        display: flex;
+    padding: 0.5em;
+    background-color: rgba(255, 20, 145, 0.897);
+    gap: 1em;
+        a{
+        text-decoration: none;
+        color: black;
+        background-color: rgb(255, 125, 190);
+        border-radius: 0.2em;
+        padding:0.3em;
+        min-width: 80px;
+        text-align: center;
+    }
+    a:hover{
+        background-color: rgb(251, 105, 207);
+    }
+
+    .divider{
+        flex: 1 1 auto;
+    }
+}
